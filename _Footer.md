@@ -4,4 +4,4 @@
 `Digital Design | TypeFace - NAME: Aegis Exalted Regular`
 ***
 
-_To View Official License Personnel, please click [here](https://github.com/Motion-i/Clamp-CC-x.1-License-Registry/wiki/Registry)_.
+_To View Official License Statements, please click [here](https://motion-i.github.io/Clamp-CC-x.1-License-Registry/)_.
