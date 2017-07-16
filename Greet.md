@@ -1,1 +1,0 @@
-Welcome to the Official Clamp CC x.1 License Registry!
