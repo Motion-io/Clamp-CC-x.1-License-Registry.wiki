@@ -6,3 +6,9 @@
 
 `Nicholas Caillouet, Dylan Townsend, Blake Funderburg`
 ***
+
+**OFFICIAL LICENSEE(S):**
+
+`      `
+***
+
