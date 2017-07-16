@@ -1,11 +1,5 @@
 
-**OFFICIAL LICENSEE(S):**
-
-`      `
-***
-
-
-**OFFICIAL PROJECT(S) / WORK(S):**
+**OFFICIALLY LICENSED PROJECT(S) / WORK(S) UNDER THE CLAMP CC X.1 LICENSE:**
 
 `      `
 ***
