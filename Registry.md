@@ -1,4 +1,4 @@
-#                                        Clamp CC x.1 License Officials.
+#                                        Clamp CC x.1 License.
 ***
 
 
